@@ -60,8 +60,6 @@ Aplikácia:
 | `HlavnyFormular.Designer.cs` | rozmiestnenie komponentov v okne |
 | `HlavnyFormular.Vzhlad.cs` | farebná paleta, písma a štýly (tlačidlá, tabuľka, hlavička) |
 
-Podrobné vysvetlenie, ako kód funguje, je v súbore [AKO_FUNGUJE_KOD.md](AKO_FUNGUJE_KOD.md).
-
 ## Spustenie
 
 1. Otvorte `PlanovacUloh.sln` vo Visual Studiu 2022 (s nainštalovaným .NET 8 SDK).
