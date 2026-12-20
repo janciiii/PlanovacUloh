@@ -1,0 +1,8 @@
+# Výstupy kompilácie – na GitHub nepatria, Visual Studio ich vytvorí znova
+bin/
+obj/
+
+# Nastavenia Visual Studia konkrétneho používateľa
+.vs/
+*.user
+*.suo
